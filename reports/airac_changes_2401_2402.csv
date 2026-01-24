@@ -1,0 +1,10 @@
+change_type,entity,icao,field,old_value,new_value,airac_from,airac_to,impact
+ADD,AIRPORT,SBBR,,,"{'name': 'BRASÍLIA JUSCELINO KUBITSCHEK', 'lat_dms': '15°52\'8.400""S', 'lon_dms': '47°55\'15.600""W', 'elev_m': 1053, 'status': 'OPERATIONAL'}",2401,2402,MEDIUM
+REMOVE,AIRPORT,,,"{'name': {nan: nan}, 'lat_dms': {nan: nan}, 'lon_dms': {nan: nan}, 'elev_m': {nan: nan}, 'status': {nan: nan}, 'Unnamed: 6': {nan: nan}}",,2401,2402,HIGH
+MODIFY,AIRPORT,SBCF,lon_dms,"43°58'19.200""W","43°58'19.202""W",2401,2402,HIGH
+MODIFY,AIRPORT,SBPA,status,CLOSED,RESTRICTED,2401,2402,MEDIUM
+MODIFY,AIRPORT,SBRJ,status,CLOSED,RESTRICTED,2401,2402,MEDIUM
+MODIFY,AIRPORT,SBGR,lat_dms,"20°14'8.679""S","20°14'8.680""S",2401,2402,HIGH
+MODIFY,AIRPORT,SBGR,lon_dms,"46°28'23.002""W","46°28'23.001""W",2401,2402,HIGH
+MODIFY,AIRPORT,SBGL,lat_dms,"15°52'8.400""S","22°48'36.000""S",2401,2402,HIGH
+MODIFY,AIRPORT,SBGL,lon_dms,"47°55'15.600""W","43°15'3.600""W",2401,2402,HIGH
